@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Performance</title>
+    <link rel="stylesheet" href="{{ url_for('static',filename='css/style.css') }}">
+</head>
+
+<body>
+    <header><a class="brand" href="/">PneumoScan</a>
+        <nav><a href="/">Home</a><a href="/about">About</a><a href="/performance">Performance</a></nav>
+    </header>
+    <main class="page card">
+        <p class="tag">HELD-OUT TEST SET</p>
+        <h1>Model performance</h1>{% if metrics %}
+        <div class="metrics">
+            <div>Accuracy<strong>{{ (metrics.accuracy*100)|round(2) }}%</strong></div>
+            <div>Precision<strong>{{ (metrics.precision*100)|round(2) }}%</strong></div>
+            <div>Recall<strong>{{ (metrics.recall*100)|round(2) }}%</strong></div>
+            <div>F1 score<strong>{{ (metrics.f1_score*100)|round(2) }}%</strong></div>
+            <div>ROC-AUC<strong>{{ (metrics.roc_auc*100)|round(2) }}%</strong></div>
+        </div>
+        <p class="muted">Test images: {{ metrics.test_images }}</p>
+        {% else %}
+        <p>Metrics are not available. Train the model first.</p>{% endif %}
+        <p class="warning">These results describe this dataset split only and do not establish clinical performance.</p>
+    </main>
+    <footer>Educational demonstration only</footer>
+</body>
+
+</html>

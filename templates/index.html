@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>PneumoScan</title>
+    <link rel="stylesheet" href="{{ url_for('static',filename='css/style.css') }}">
+    <script defer src="{{ url_for('static',filename='js/script.js') }}"></script>
+</head>
+
+<body>
+    <header><a class="brand" href="/">PneumoScan</a>
+        <nav><a href="/">Home</a><a href="/about">About</a><a href="/performance">Performance</a></nav>
+    </header>
+    <main class="hero">
+        <section>
+            <p class="tag">AIML STUDENT PROJECT</p>
+            <h1>Chest X-ray Pneumonia Screening</h1>
+            <p class="muted">An educational image-classification demo using a CNN transfer-learning model.</p>
+            <form action="/predict" method="POST" enctype="multipart/form-data" class="card">
+                <label for="xray">Choose a chest X-ray image (JPG/PNG)</label><input id="xray" name="xray" type="file" accept=".jpg,.jpeg,.png" required>
+                <p id="file-name" class="muted">No file selected</p><button type="submit">Run prediction</button></form>
+            <p class="warning">Educational use only. Not a medical device or diagnosis.</p>
+        </section>
+        <aside class="card">
+            <h2>How it works</h2>
+            <ol>
+                <li>Choose an image.</li>
+                <li>The app resizes it.</li>
+                <li>The trained model returns a class estimate.</li>
+            </ol>
+        </aside>
+    </main>
+    <footer>Student project · Educational demonstration only</footer>
+</body>
+
+</html>

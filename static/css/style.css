@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #0b1220;
+    color: #e8eefc;
+    font-family: Arial, sans-serif
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 22px 7%;
+    border-bottom: 1px solid #29364d
+}
+
+.brand {
+    color: #72d8c6;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap
+}
+
+nav a {
+    color: #bdc9dc;
+    text-decoration: none
+}
+
+nav a:hover {
+    color: #72d8c6
+}
+
+.hero {
+    width: min(1100px, 88%);
+    margin: 65px auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 30px;
+    align-items: center
+}
+
+.page {
+    width: min(900px, 90%);
+    margin: 55px auto
+}
+
+.card {
+    background: #142139;
+    border: 1px solid #2b3d59;
+    border-radius: 17px;
+    padding: 26px
+}
+
+.hero h1,
+.page h1 {
+    font-size: clamp(32px, 5vw, 50px);
+    margin: 12px 0
+}
+
+.tag {
+    color: #72d8c6;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold
+}
+
+.muted {
+    color: #a4b2c9;
+    line-height: 1.6
+}
+
+.card form {
+    display: grid;
+    gap: 14px;
+    margin-top: 25px
+}
+
+input[type=file] {
+    padding: 12px;
+    border: 1px dashed #60738f;
+    border-radius: 8px;
+    color: #dce5f3
+}
+
+button,
+.button {
+    display: inline-block;
+    border: 0;
+    border-radius: 8px;
+    padding: 13px 18px;
+    background: #48c6b2;
+    color: #06151b;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer
+}
+
+.warning {
+    background: #382f20;
+    color: #f0d39a;
+    padding: 13px;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.5
+}
+
+.result {
+    color: #72d8c6;
+    font-size: 32px
+}
+
+.error {
+    color: #ffaaaa
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 12px
+}
+
+.metrics div {
+    background: #0d192c;
+    padding: 17px;
+    border-radius: 10px;
+    color: #a4b2c9
+}
+
+.metrics strong {
+    display: block;
+    color: #72d8c6;
+    font-size: 22px;
+    margin-top: 8px
+}
+
+footer {
+    text-align: center;
+    color: #75849e;
+    padding: 30px;
+    font-size: 13px
+}
+
+@media(max-width:720px) {
+    .hero {
+        grid-template-columns: 1fr;
+        margin: 35px auto
+    }
+    header {
+        align-items: flex-start;
+        flex-direction: column
+    }
+}

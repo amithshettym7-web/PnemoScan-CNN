@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static',filename='css/style.css') }}">
+</head>
+
+<body>
+    <header><a class="brand" href="/">PneumoScan</a>
+        <nav><a href="/">Home</a><a href="/about">About</a><a href="/performance">Performance</a></nav>
+    </header>
+    <main class="page card">
+        <h1>Model output</h1>{% if error %}
+        <p class="error">{{ error }}</p>{% elif result %}
+        <p class="tag">PREDICTED DATASET CLASS</p>
+        <h2 class="result">{{ result }}</h2>
+        <p>Model score for this class: <strong>{{ confidence }}%</strong></p>
+        <p class="muted">This is a model score, not a medical probability. File: {{ image_name }}</p>{% endif %}
+        <p class="warning">This result is not a diagnosis. Do not use it for healthcare decisions. Consult a qualified healthcare professional for medical concerns.</p><a class="button" href="/">Try another image</a></main>
+    <footer>Educational demonstration only</footer>
+</body>
+
+</html>

@@ -1,0 +1,13 @@
+# Dataset
+dataset/
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Uploaded images
+static/uploads/
+
+# Environment variables
+.env

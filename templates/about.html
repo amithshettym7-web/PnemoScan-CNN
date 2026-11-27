@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>About</title>
+    <link rel="stylesheet" href="{{ url_for('static',filename='css/style.css') }}">
+</head>
+
+<body>
+    <header><a class="brand" href="/">PneumoScan</a>
+        <nav><a href="/">Home</a><a href="/about">About</a><a href="/performance">Performance</a></nav>
+    </header>
+    <main class="page card">
+        <p class="tag">PROJECT OVERVIEW</p>
+        <h1>About this project</h1>
+        <p>This project demonstrates binary image classification of chest X-ray images into NORMAL and PNEUMONIA dataset categories.</p>
+        <h2>Model approach</h2>
+        <p>MobileNetV2 transfer learning is used. The classification head is trained first, followed by limited fine-tuning.</p>
+        <h2>Limitations</h2>
+        <p>This student project is for learning only. It is not clinically validated and must not be used to diagnose or guide treatment.</p>
+    </main>
+    <footer>Educational demonstration only</footer>
+</body>
+
+</html>
