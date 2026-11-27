@@ -384,3 +384,5 @@ Always consult qualified healthcare professionals for medical concerns.
 - TensorFlow and Keras.
 - MobileNetV2 architecture.
 - Open-source Python community.
+
+the live link https://amithshettym7-web.github.io/PnemoScan-CNN/
